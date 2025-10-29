@@ -1,0 +1,11 @@
+body{
+  margin: 0;
+  padding: 0;
+}
+
+
+.carousel.fullscreen-active,
+.carousel.fullscreen-active .carousel-inner,
+.carousel.fullscreen-active .carousel-item > div {
+    background-color: black !important;
+}
